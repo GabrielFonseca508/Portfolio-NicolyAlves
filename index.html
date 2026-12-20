@@ -119,12 +119,10 @@
   @media (max-width:920px){ .grade-praticas{grid-template-columns:repeat(3,1fr)} }
   @media (max-width:640px){ .grade-praticas{grid-template-columns:repeat(2,1fr);gap:.65rem} .pratica img{aspect-ratio:4/3;max-height:124px} .pratica-corpo{padding:.65rem .7rem .8rem} .pratica-corpo h3{font-size:.95rem} .pratica-corpo p{font-size:.8rem} }
   .congresso-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:.8rem;align-items:start;max-width:980px;margin-inline:auto}
-  .congresso-grid img{width:100%;border-radius:16px;border:3px solid var(--papel);box-shadow:var(--sombra);object-fit:cover;object-position:50% 22%}
-  .congresso-grid .retrato img{aspect-ratio:1/1;max-height:188px}
-  .congresso-grid .paisagem img{aspect-ratio:4/3;max-height:150px}
+  .congresso-grid img{width:100%;aspect-ratio:4/3;max-height:150px;border-radius:16px;border:3px solid var(--papel);box-shadow:var(--sombra);object-fit:cover;object-position:50% 22%}
   @media (max-width:920px){ .congresso-grid{grid-template-columns:repeat(3,1fr);max-width:620px} }
   @media (max-width:560px){ .congresso-grid{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:480px){ .congresso-grid{gap:.6rem;max-width:100%} .congresso-grid .retrato img{max-height:158px} .congresso-grid .paisagem img{max-height:126px} figcaption{font-size:.78rem} }
+  @media (max-width:480px){ .congresso-grid{gap:.6rem;max-width:100%} .congresso-grid img{max-height:126px} figcaption{font-size:.78rem} }
   .jornada{background:var(--creme-2)}
   .linha-tempo{position:relative;max-width:740px;margin:0 auto;padding:0;list-style:none}
   .linha-tempo::before{content:"";position:absolute;left:18px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(var(--blush),var(--cereja-viva))}
